@@ -1,7 +1,7 @@
 {
   "programId": "aew-collision",
   "tvMazeId": 68778,
-  "fetchedAt": "2026-11-09T13:03:24.815Z",
+  "fetchedAt": "2026-11-16T12:55:41.368Z",
   "show": {
     "id": 68778,
     "url": "https://www.tvmaze.com/shows/68778/aew-collision",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624690.jpg"
     },
     "summary": "<p>This live, two-hour, in-ring show will air every Saturday night from 8-10 p.m. ET and feature more wrestlers, more stories and more action to super-serve fans. <b>AEW: Collision </b>will feature headliners including Miro, Samoa Joe, Thunder Rosa, Powerhouse Hobbs, and Andrade El Idolo. </p>",
-    "updated": 1794173095,
+    "updated": 1794700319,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/68778"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3784675",
-        "name": "#179 - Chris Jericho's Rock 'N' Wrestling Rager: Norwegian Jewel in Miami, FL"
+        "href": "https://api.tvmaze.com/episodes/3808788",
+        "name": "#181 - Tailgate Brawl: Full Gear: Mortgage Matchup Center in Phoenix, AZ"
       },
       "nextepisode": {
-        "href": "https://api.tvmaze.com/episodes/3784676",
-        "name": "#180 - Maverik Center in West Valley, UT"
+        "href": "https://api.tvmaze.com/episodes/3784677",
+        "name": "#182 - Resch Center in Green Bay, WI"
       }
     }
   },
@@ -4777,9 +4777,9 @@
       "number": 51,
       "type": "regular",
       "airdate": "2026-11-11",
-      "airtime": "22:00",
-      "airstamp": "2026-11-12T03:00:00+00:00",
-      "runtime": 60,
+      "airtime": "22:27",
+      "airstamp": "2026-11-12T03:27:00+00:00",
+      "runtime": 69,
       "rating": {
         "average": null
       },
@@ -4802,9 +4802,9 @@
       "season": 4,
       "number": 52,
       "type": "regular",
-      "airdate": "2027-11-14",
+      "airdate": "2026-11-14",
       "airtime": "19:00",
-      "airstamp": "2027-11-15T00:00:00+00:00",
+      "airstamp": "2026-11-15T00:00:00+00:00",
       "runtime": 60,
       "rating": {
         "average": null
@@ -4855,8 +4855,8 @@
       "number": 54,
       "type": "regular",
       "airdate": "2026-11-26",
-      "airtime": "20:00",
-      "airstamp": "2026-11-27T01:00:00+00:00",
+      "airtime": "21:00",
+      "airstamp": "2026-11-27T02:00:00+00:00",
       "runtime": 120,
       "rating": {
         "average": null

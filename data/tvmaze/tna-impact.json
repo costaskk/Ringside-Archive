@@ -1,7 +1,7 @@
 {
   "programId": "tna-impact",
   "tvMazeId": 1349,
-  "fetchedAt": "2026-11-09T13:03:20.119Z",
+  "fetchedAt": "2026-11-16T12:55:36.316Z",
   "show": {
     "id": 1349,
     "url": "https://www.tvmaze.com/shows/1349/tna-impact",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 4.6
     },
-    "weight": 95,
+    "weight": 96,
     "network": {
       "id": 20,
       "name": "AMC",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/613/1533807.jpg"
     },
     "summary": "<p><b>TNA iMPACT!</b> is 2 hours of fast paced, innovative, usually high flying, sometimes brutal pro-wrestling. Featuring a mix of stars you know and love and new, up and coming talent, it'll blow away the cobwebs and leave you wanting more.</p>",
-    "updated": 1793343324,
+    "updated": 1794516556,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/1349"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3799950",
-        "name": "Episode 45"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3799951",
         "name": "Episode 46"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3799952",
+        "name": "Episode 47"
       }
     }
   },
@@ -31629,6 +31629,214 @@
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3799958"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815385,
+      "url": "https://www.tvmaze.com/episodes/3815385/tna-impact-2027-01-07-episode-1",
+      "name": "Episode 1",
+      "season": 2027,
+      "number": 1,
+      "type": "regular",
+      "airdate": "2027-01-07",
+      "airtime": "21:00",
+      "airstamp": "2027-01-08T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815385"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815386,
+      "url": "https://www.tvmaze.com/episodes/3815386/tna-impact-2027-01-14-episode-2",
+      "name": "Episode 2",
+      "season": 2027,
+      "number": 2,
+      "type": "regular",
+      "airdate": "2027-01-14",
+      "airtime": "21:00",
+      "airstamp": "2027-01-15T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815386"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815387,
+      "url": "https://www.tvmaze.com/episodes/3815387/tna-impact-2027-01-21-episode-3",
+      "name": "Episode 3",
+      "season": 2027,
+      "number": 3,
+      "type": "regular",
+      "airdate": "2027-01-21",
+      "airtime": "21:00",
+      "airstamp": "2027-01-22T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815387"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815388,
+      "url": "https://www.tvmaze.com/episodes/3815388/tna-impact-2027-01-28-episode-4",
+      "name": "Episode 4",
+      "season": 2027,
+      "number": 4,
+      "type": "regular",
+      "airdate": "2027-01-28",
+      "airtime": "21:00",
+      "airstamp": "2027-01-29T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815388"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815389,
+      "url": "https://www.tvmaze.com/episodes/3815389/tna-impact-2027-02-04-episode-5",
+      "name": "Episode 5",
+      "season": 2027,
+      "number": 5,
+      "type": "regular",
+      "airdate": "2027-02-04",
+      "airtime": "21:00",
+      "airstamp": "2027-02-05T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815389"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815390,
+      "url": "https://www.tvmaze.com/episodes/3815390/tna-impact-2027-02-11-episode-6",
+      "name": "Episode 6",
+      "season": 2027,
+      "number": 6,
+      "type": "regular",
+      "airdate": "2027-02-11",
+      "airtime": "21:00",
+      "airstamp": "2027-02-12T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815390"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815391,
+      "url": "https://www.tvmaze.com/episodes/3815391/tna-impact-2027-02-18-episode-7",
+      "name": "Episode 7",
+      "season": 2027,
+      "number": 7,
+      "type": "regular",
+      "airdate": "2027-02-18",
+      "airtime": "21:00",
+      "airstamp": "2027-02-19T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815391"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/1349",
+          "name": "TNA iMPACT!"
+        }
+      }
+    },
+    {
+      "id": 3815392,
+      "url": "https://www.tvmaze.com/episodes/3815392/tna-impact-2027-02-25-episode-8",
+      "name": "Episode 8",
+      "season": 2027,
+      "number": 8,
+      "type": "regular",
+      "airdate": "2027-02-25",
+      "airtime": "21:00",
+      "airstamp": "2027-02-26T02:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3815392"
         },
         "show": {
           "href": "https://api.tvmaze.com/shows/1349",

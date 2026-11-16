@@ -1,7 +1,7 @@
 {
   "programId": "lucha-underground-tv",
   "tvMazeId": 653,
-  "fetchedAt": "2026-11-09T13:03:21.984Z",
+  "fetchedAt": "2026-11-16T12:55:38.339Z",
   "show": {
     "id": 653,
     "url": "https://www.tvmaze.com/shows/653/lucha-underground",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 7.9
     },
-    "weight": 66,
+    "weight": 94,
     "network": {
       "id": 21,
       "name": "El Rey Network",

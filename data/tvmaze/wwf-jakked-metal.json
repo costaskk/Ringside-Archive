@@ -1,7 +1,7 @@
 {
   "programId": "wwf-jakked-metal",
   "tvMazeId": 27905,
-  "fetchedAt": "2026-11-09T13:03:18.991Z",
+  "fetchedAt": "2026-11-16T12:55:35.261Z",
   "show": {
     "id": 27905,
     "url": "https://www.tvmaze.com/shows/27905/wwe-metal",
@@ -27,7 +27,7 @@
     "rating": {
       "average": null
     },
-    "weight": 67,
+    "weight": 39,
     "network": {
       "id": 72,
       "name": "Syndication",

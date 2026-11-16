@@ -1,7 +1,7 @@
 {
   "programId": "clash-champions",
   "tvMazeId": 67072,
-  "fetchedAt": "2026-11-09T13:03:17.280Z",
+  "fetchedAt": "2026-11-16T12:55:33.445Z",
   "show": {
     "id": 67072,
     "url": "https://www.tvmaze.com/shows/67072/clash-of-the-champions",
@@ -22,7 +22,7 @@
     "rating": {
       "average": null
     },
-    "weight": 10,
+    "weight": 28,
     "network": {
       "id": 32,
       "name": "TBS",

@@ -1,7 +1,7 @@
 {
   "programId": "wwe-raw",
   "tvMazeId": 802,
-  "fetchedAt": "2026-11-09T13:03:17.789Z",
+  "fetchedAt": "2026-11-16T12:55:33.972Z",
   "show": {
     "id": 802,
     "url": "https://www.tvmaze.com/shows/802/wwe-monday-night-raw",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568559.jpg"
     },
     "summary": "<p><b>WWE Monday Night RAW</b> is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere wrestling event and brand. Since its launch in 1993, WWE Monday Night RAW continues to air live on Monday nights. It is generally seen as the company's flagship program due to its prolific history, high ratings, weekly live format, and emphasis on pay-per-views. Monday Night RAW is high profile enough to attract frequent visits from celebrities who usually serve as guest hosts for a single live event. Since its first episode, the show has been broadcast live or recorded from more than 197 different arenas in 165 cities and towns in seven different nations: including the United States, Canada, the United Kingdom twice a year, Afghanistan for a special Tribute to the Troops, Germany, Japan, Italy and Mexico.</p>",
-    "updated": 1794224934,
+    "updated": 1794769907,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/802"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3717630",
-        "name": "#1745 - Bon Secours Wellness Arena in Greenville, SC"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3717631",
         "name": "#1746 - Lenovo Center in Raleigh, NC"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3717632",
+        "name": "#1747 - Intrust Bank Arena in Wichita, KS"
       }
     }
   },
@@ -45655,12 +45655,12 @@
       "airdate": "2026-11-09",
       "airtime": "",
       "airstamp": "2026-11-09T12:00:00+00:00",
-      "runtime": null,
+      "runtime": 150,
       "rating": {
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>WWE Crown Jewel fallout.</p><p>After scoring a controversial victory against an injured Chad Gable last week, Ethan Page returns as the new Intercontinental Champion. </p><p>Cody Rhodes to venture to Raw after win over Randy Orton at Crown Jewel.</p><p>Bayley vs. Michin.</p><p>IYO SKY &amp; a mystery partner vs. Raquel Rodriguez &amp; Roxanne Perez. </p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3717630"

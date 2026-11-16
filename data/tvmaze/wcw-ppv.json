@@ -1,7 +1,7 @@
 {
   "programId": "wcw-ppv",
   "tvMazeId": 55749,
-  "fetchedAt": "2026-11-09T13:03:16.149Z",
+  "fetchedAt": "2026-11-16T12:55:32.262Z",
   "show": {
     "id": 55749,
     "url": "https://www.tvmaze.com/shows/55749/wcw-ppv",
@@ -22,7 +22,7 @@
     "rating": {
       "average": null
     },
-    "weight": 31,
+    "weight": 66,
     "network": {
       "id": 138,
       "name": "Pay-Per-View",

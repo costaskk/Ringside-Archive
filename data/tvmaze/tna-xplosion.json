@@ -1,7 +1,7 @@
 {
   "programId": "tna-xplosion",
   "tvMazeId": 9181,
-  "fetchedAt": "2026-11-09T13:03:19.719Z",
+  "fetchedAt": "2026-11-16T12:55:35.998Z",
   "show": {
     "id": 9181,
     "url": "https://www.tvmaze.com/shows/9181/tna-xplosion",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 73,
+    "weight": 81,
     "network": {
       "id": 1565,
       "name": "5Select",

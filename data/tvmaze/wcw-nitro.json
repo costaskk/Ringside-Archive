@@ -1,7 +1,7 @@
 {
   "programId": "wcw-nitro",
   "tvMazeId": 9394,
-  "fetchedAt": "2026-11-09T13:03:17.825Z",
+  "fetchedAt": "2026-11-16T12:55:34.022Z",
   "show": {
     "id": 9394,
     "url": "https://www.tvmaze.com/shows/9394/wcw-monday-nitro",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 80,
+    "weight": 87,
     "network": {
       "id": 14,
       "name": "TNT",
