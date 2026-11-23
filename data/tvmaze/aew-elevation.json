@@ -1,7 +1,7 @@
 {
   "programId": "aew-elevation",
   "tvMazeId": 53780,
-  "fetchedAt": "2026-11-16T12:55:40.540Z",
+  "fetchedAt": "2026-11-23T14:57:03.221Z",
   "show": {
     "id": 53780,
     "url": "https://www.tvmaze.com/shows/53780/aew-dark-elevation",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 70,
+    "weight": 89,
     "network": null,
     "webChannel": {
       "id": 21,

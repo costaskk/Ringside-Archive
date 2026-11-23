@@ -1,7 +1,7 @@
 {
   "programId": "wwe-smackdown",
   "tvMazeId": 803,
-  "fetchedAt": "2026-11-16T12:55:35.055Z",
+  "fetchedAt": "2026-11-23T14:56:58.767Z",
   "show": {
     "id": 803,
     "url": "https://www.tvmaze.com/shows/803/wwe-friday-night-smackdown",
@@ -51,18 +51,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/568/1420164.jpg"
     },
     "summary": "<p>Featuring a star-studded cast of WWE Superstars, <b>SmackDown Live</b> delivers a shot of adrenaline to viewers and bring fans over-the-top action, feats of athleticism beyond the reach of mortal men, and WWE's special brand of drama.</p>",
-    "updated": 1794620130,
+    "updated": 1795268851,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/803"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3717639",
-        "name": "#1419 - Amerant Bank Arena in Fort Lauderdale, FL"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3717640",
         "name": "#1420 - Ford Center in Evansville, IN"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3717641",
+        "name": "#1421 - Intrust Bank Arena in Wichita, KS"
       }
     }
   },
@@ -37337,7 +37337,7 @@
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>At Survivor Series, Charlotte Flair, Stephanie Vaquer, Alexa Bliss, Tatum Paxley and Bayley will battle Fatal Influence, Jade Cargill and Michin in a WarGames Match. En route to the career-altering showdown, The Queen will take on The Storm to determine which team will get the WarGames advantage. </p><p>Following comments from Damian Priest questioning whether United States Champion Trick Williams deserves the opportunities he has been receiving, the two Superstars will go one-on-one in a non-title match.</p><p>Last week, The War Raiders interrupted The MFTs' WWE Tag Team Championship Match against Bakusai with a brutal attack. Tonight, Shinsuke Nakamura and Kyoki will be out for retribution against Erik and Ivar in an explosive tag team showdown. </p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3717640"

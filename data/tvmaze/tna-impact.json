@@ -1,7 +1,7 @@
 {
   "programId": "tna-impact",
   "tvMazeId": 1349,
-  "fetchedAt": "2026-11-16T12:55:36.316Z",
+  "fetchedAt": "2026-11-23T14:56:59.737Z",
   "show": {
     "id": 1349,
     "url": "https://www.tvmaze.com/shows/1349/tna-impact",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/613/1533807.jpg"
     },
     "summary": "<p><b>TNA iMPACT!</b> is 2 hours of fast paced, innovative, usually high flying, sometimes brutal pro-wrestling. Featuring a mix of stars you know and love and new, up and coming talent, it'll blow away the cobwebs and leave you wanting more.</p>",
-    "updated": 1794516556,
+    "updated": 1795145643,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/1349"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3799951",
-        "name": "Episode 46"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3799952",
         "name": "Episode 47"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3799954",
+        "name": "Episode 48"
       }
     }
   },
@@ -31481,37 +31481,11 @@
       }
     },
     {
-      "id": 3799953,
-      "url": "https://www.tvmaze.com/episodes/3799953/tna-impact-2026-11-26-episode-48",
+      "id": 3799954,
+      "url": "https://www.tvmaze.com/episodes/3799954/tna-impact-2026-12-03-episode-48",
       "name": "Episode 48",
       "season": 2026,
       "number": 48,
-      "type": "regular",
-      "airdate": "2026-11-26",
-      "airtime": "21:00",
-      "airstamp": "2026-11-27T02:00:00+00:00",
-      "runtime": 120,
-      "rating": {
-        "average": null
-      },
-      "image": null,
-      "summary": null,
-      "_links": {
-        "self": {
-          "href": "https://api.tvmaze.com/episodes/3799953"
-        },
-        "show": {
-          "href": "https://api.tvmaze.com/shows/1349",
-          "name": "TNA iMPACT!"
-        }
-      }
-    },
-    {
-      "id": 3799954,
-      "url": "https://www.tvmaze.com/episodes/3799954/tna-impact-2026-12-03-episode-49",
-      "name": "Episode 49",
-      "season": 2026,
-      "number": 49,
       "type": "regular",
       "airdate": "2026-12-03",
       "airtime": "21:00",
@@ -31534,10 +31508,10 @@
     },
     {
       "id": 3799955,
-      "url": "https://www.tvmaze.com/episodes/3799955/tna-impact-2026-12-10-episode-50",
-      "name": "Episode 50",
+      "url": "https://www.tvmaze.com/episodes/3799955/tna-impact-2026-12-10-episode-49",
+      "name": "Episode 49",
       "season": 2026,
-      "number": 50,
+      "number": 49,
       "type": "regular",
       "airdate": "2026-12-10",
       "airtime": "21:00",
@@ -31560,10 +31534,10 @@
     },
     {
       "id": 3799956,
-      "url": "https://www.tvmaze.com/episodes/3799956/tna-impact-2026-12-17-episode-51",
-      "name": "Episode 51",
+      "url": "https://www.tvmaze.com/episodes/3799956/tna-impact-2026-12-17-episode-50",
+      "name": "Episode 50",
       "season": 2026,
-      "number": 51,
+      "number": 50,
       "type": "regular",
       "airdate": "2026-12-17",
       "airtime": "21:00",
@@ -31586,10 +31560,10 @@
     },
     {
       "id": 3799957,
-      "url": "https://www.tvmaze.com/episodes/3799957/tna-impact-2026-12-24-episode-52",
-      "name": "Episode 52",
+      "url": "https://www.tvmaze.com/episodes/3799957/tna-impact-2026-12-24-episode-51",
+      "name": "Episode 51",
       "season": 2026,
-      "number": 52,
+      "number": 51,
       "type": "regular",
       "airdate": "2026-12-24",
       "airtime": "21:00",
@@ -31612,10 +31586,10 @@
     },
     {
       "id": 3799958,
-      "url": "https://www.tvmaze.com/episodes/3799958/tna-impact-2026-12-31-episode-53",
-      "name": "Episode 53",
+      "url": "https://www.tvmaze.com/episodes/3799958/tna-impact-2026-12-31-episode-52",
+      "name": "Episode 52",
       "season": 2026,
-      "number": 53,
+      "number": 52,
       "type": "regular",
       "airdate": "2026-12-31",
       "airtime": "21:00",

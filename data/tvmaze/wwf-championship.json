@@ -1,7 +1,7 @@
 {
   "programId": "wwf-championship",
   "tvMazeId": 25514,
-  "fetchedAt": "2026-11-16T12:55:32.284Z",
+  "fetchedAt": "2026-11-23T14:56:56.348Z",
   "show": {
     "id": 25514,
     "url": "https://www.tvmaze.com/shows/25514/wwf-championship-wrestling",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 44,
+    "weight": 55,
     "network": {
       "id": 72,
       "name": "Syndication",

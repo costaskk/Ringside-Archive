@@ -1,7 +1,7 @@
 {
   "programId": "aew-dynamite",
   "tvMazeId": 42189,
-  "fetchedAt": "2026-11-16T12:55:39.981Z",
+  "fetchedAt": "2026-11-23T14:57:02.719Z",
   "show": {
     "id": 42189,
     "url": "https://www.tvmaze.com/shows/42189/all-elite-wrestling-dynamite",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624689.jpg"
     },
     "summary": "<p>WarnerMedia announced today that it is partnering with All Elite Wrestling (AEW), the new professional wrestling promotion featuring a world-class roster of diverse male and female wrestlers, giving fans a new wrestling experience for the first time in 20 years. WarnerMedia and AEW together will build this powerhouse sporting league from the ground up and will begin airing weekly matches later this year. With this league, AEW is introducing a new generation of wrestlers to fans, offering fun, gripping and authentic athletic matches that will make wrestling more accessible to a broad audience.</p>",
-    "updated": 1794458441,
+    "updated": 1795329422,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/42189"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3774981",
-        "name": "#370 - Maverik Center in West Valley City, UT"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3774982",
         "name": "#371 - Mission Ballroom in Denver, CO"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3774983",
+        "name": "#372 - Thanksgiving Eve: LFCU Arena in Omaha, NE"
       }
     }
   },
@@ -9916,7 +9916,7 @@
       "airdate": "2026-11-18",
       "airtime": "20:00",
       "airstamp": "2026-11-19T01:00:00+00:00",
-      "runtime": 120,
+      "runtime": 149,
       "rating": {
         "average": null
       },
@@ -9968,7 +9968,7 @@
       "airdate": "2026-12-02",
       "airtime": "20:00",
       "airstamp": "2026-12-03T01:00:00+00:00",
-      "runtime": 120,
+      "runtime": 180,
       "rating": {
         "average": null
       },
@@ -10081,6 +10081,162 @@
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3795537"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/42189",
+          "name": "All Elite Wrestling: Dynamite"
+        }
+      }
+    },
+    {
+      "id": 3824461,
+      "url": "https://www.tvmaze.com/episodes/3824461/all-elite-wrestling-dynamite-9x02-377-h-e-b-center-in-cedar-park-tx",
+      "name": "#377 - H-E-B Center in Cedar Park, TX",
+      "season": 9,
+      "number": 2,
+      "type": "regular",
+      "airdate": "2027-01-06",
+      "airtime": "20:00",
+      "airstamp": "2027-01-07T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3824461"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/42189",
+          "name": "All Elite Wrestling: Dynamite"
+        }
+      }
+    },
+    {
+      "id": 3824462,
+      "url": "https://www.tvmaze.com/episodes/3824462/all-elite-wrestling-dynamite-9x03-378-payne-arena-in-hidalgo-tx",
+      "name": "#378 - Payne Arena in Hidalgo, TX",
+      "season": 9,
+      "number": 3,
+      "type": "regular",
+      "airdate": "2027-01-13",
+      "airtime": "20:00",
+      "airstamp": "2027-01-14T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3824462"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/42189",
+          "name": "All Elite Wrestling: Dynamite"
+        }
+      }
+    },
+    {
+      "id": 3824463,
+      "url": "https://www.tvmaze.com/episodes/3824463/all-elite-wrestling-dynamite-9x04-379-maximum-carnage-uno-lakefront-arena-in-new-orleans-la",
+      "name": "#379 - Maximum Carnage: UNO Lakefront Arena in New Orleans, LA",
+      "season": 9,
+      "number": 4,
+      "type": "regular",
+      "airdate": "2027-01-20",
+      "airtime": "20:00",
+      "airstamp": "2027-01-21T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3824463"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/42189",
+          "name": "All Elite Wrestling: Dynamite"
+        }
+      }
+    },
+    {
+      "id": 3824464,
+      "url": "https://www.tvmaze.com/episodes/3824464/all-elite-wrestling-dynamite-9x05-380-tucson-arena-in-tucson-az",
+      "name": "#380 - Tucson Arena in Tucson, AZ",
+      "season": 9,
+      "number": 5,
+      "type": "regular",
+      "airdate": "2027-01-27",
+      "airtime": "20:00",
+      "airstamp": "2027-01-28T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3824464"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/42189",
+          "name": "All Elite Wrestling: Dynamite"
+        }
+      }
+    },
+    {
+      "id": 3824465,
+      "url": "https://www.tvmaze.com/episodes/3824465/all-elite-wrestling-dynamite-9x06-381-smart-financial-centre-in-sugar-land-tx",
+      "name": "#381 - Smart Financial Centre in Sugar Land, TX",
+      "season": 9,
+      "number": 6,
+      "type": "regular",
+      "airdate": "2027-02-03",
+      "airtime": "20:00",
+      "airstamp": "2027-02-04T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3824465"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/42189",
+          "name": "All Elite Wrestling: Dynamite"
+        }
+      }
+    },
+    {
+      "id": 3824466,
+      "url": "https://www.tvmaze.com/episodes/3824466/all-elite-wrestling-dynamite-9x07-382-the-o2-in-london-england",
+      "name": "#382 - The O2 in London, England",
+      "season": 9,
+      "number": 7,
+      "type": "regular",
+      "airdate": "2027-02-10",
+      "airtime": "20:00",
+      "airstamp": "2027-02-11T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3824466"
         },
         "show": {
           "href": "https://api.tvmaze.com/shows/42189",

@@ -1,7 +1,7 @@
 {
   "programId": "wwe-saturday-main-event",
   "tvMazeId": 5757,
-  "fetchedAt": "2026-11-16T12:55:32.867Z",
+  "fetchedAt": "2026-11-23T14:56:56.813Z",
   "show": {
     "id": 5757,
     "url": "https://www.tvmaze.com/shows/5757/wwe-saturday-nights-main-event",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 94,
+    "weight": 82,
     "network": null,
     "webChannel": {
       "id": 347,

@@ -1,7 +1,7 @@
 {
   "programId": "tna-one-night-only",
   "tvMazeId": 80638,
-  "fetchedAt": "2026-11-16T12:55:38.055Z",
+  "fetchedAt": "2026-11-23T14:57:01.049Z",
   "show": {
     "id": 80638,
     "url": "https://www.tvmaze.com/shows/80638/tna-one-night-only",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 8,
+    "weight": 5,
     "network": {
       "id": 138,
       "name": "Pay-Per-View",

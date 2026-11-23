@@ -1,7 +1,7 @@
 {
   "programId": "wwe-ppv",
   "tvMazeId": 2855,
-  "fetchedAt": "2026-11-16T12:55:33.041Z",
+  "fetchedAt": "2026-11-23T14:56:56.849Z",
   "show": {
     "id": 2855,
     "url": "https://www.tvmaze.com/shows/2855/wwe-premium-live-events",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 7
     },
-    "weight": 98,
+    "weight": 90,
     "network": null,
     "webChannel": {
       "id": 265,
@@ -47,7 +47,7 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/645/1612505.jpg"
     },
     "summary": null,
-    "updated": 1794677738,
+    "updated": 1795227759,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/2855"
@@ -14044,8 +14044,8 @@
       "number": 12,
       "type": "regular",
       "airdate": "2026-11-28",
-      "airtime": "20:00",
-      "airstamp": "2026-11-29T01:00:00+00:00",
+      "airtime": "18:00",
+      "airstamp": "2026-11-28T23:00:00+00:00",
       "runtime": null,
       "rating": {
         "average": null

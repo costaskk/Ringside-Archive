@@ -1,7 +1,7 @@
 {
   "programId": "njpw-strong-events",
   "tvMazeId": 50263,
-  "fetchedAt": "2026-11-16T12:55:41.111Z",
+  "fetchedAt": "2026-11-23T14:57:03.721Z",
   "show": {
     "id": 50263,
     "url": "https://www.tvmaze.com/shows/50263/njpw-strong",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 61,
+    "weight": 74,
     "network": {
       "id": 263,
       "name": "TV Asahi",

@@ -1,7 +1,7 @@
 {
   "programId": "wwe-heat",
   "tvMazeId": 27898,
-  "fetchedAt": "2026-11-16T12:55:34.659Z",
+  "fetchedAt": "2026-11-23T14:56:58.333Z",
   "show": {
     "id": 27898,
     "url": "https://www.tvmaze.com/shows/27898/wwe-heat",
@@ -26,7 +26,7 @@
     "rating": {
       "average": null
     },
-    "weight": 83,
+    "weight": 63,
     "network": {
       "id": 34,
       "name": "Paramount Network",

@@ -1,7 +1,7 @@
 {
   "programId": "nwa-powerrr",
   "tvMazeId": 44265,
-  "fetchedAt": "2026-11-09T13:03:23.820Z",
+  "fetchedAt": "2026-11-23T14:57:02.963Z",
   "show": {
     "id": 44265,
     "url": "https://www.tvmaze.com/shows/44265/nwa-powerrr",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 42,
+    "weight": 69,
     "network": null,
     "webChannel": {
       "id": 21,

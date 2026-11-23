@@ -1,7 +1,7 @@
 {
   "programId": "roh-hdnet",
   "tvMazeId": 25120,
-  "fetchedAt": "2026-11-16T12:55:36.996Z",
+  "fetchedAt": "2026-11-23T14:57:00.250Z",
   "show": {
     "id": 25120,
     "url": "https://www.tvmaze.com/shows/25120/roh-on-hdnet",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 65,
+    "weight": 67,
     "network": {
       "id": 170,
       "name": "AXS TV",

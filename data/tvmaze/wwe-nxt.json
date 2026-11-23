@@ -1,7 +1,7 @@
 {
   "programId": "wwe-nxt",
   "tvMazeId": 2266,
-  "fetchedAt": "2026-11-16T12:55:37.476Z",
+  "fetchedAt": "2026-11-23T14:57:00.540Z",
   "show": {
     "id": 2266,
     "url": "https://www.tvmaze.com/shows/2266/wwe-nxt",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 6.7
     },
-    "weight": 97,
+    "weight": 96,
     "network": {
       "id": 5,
       "name": "The CW",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/624/1560269.jpg"
     },
     "summary": "<p>Each Wednesday at 8:00 p.m. ET, WWE Superstars and Divas of tomorrow face off on <b>WWE NXT</b><i>,</i> a one-hour weekly show that features the brightest and best of WWE's rising stars. WWE NXT showcases the Superstars and Divas from WWE's Performance Center as well as appearances from WWE Superstars and Legends in an intimate setting. WWE NXT broadcasts from the state-of-the-art Full Sail LIVE venue on the Full Sail University in campus in Orlando, Florida.</p>",
-    "updated": 1794366233,
+    "updated": 1794965354,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/2266"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3783600",
-        "name": "Zilla Fatu interrupted in the ring by Darkstate, Birth Right and Perros Del Mal"
+        "href": "https://api.tvmaze.com/episodes/3783601",
+        "name": "Main Event: Kendal Grey vs. Kelani Jordan (c) for the NXT Women's Championship"
       },
       "nextepisode": {
-        "href": "https://api.tvmaze.com/episodes/3783601",
-        "name": "46"
+        "href": "https://api.tvmaze.com/episodes/3783602",
+        "name": "47"
       }
     }
   },
@@ -23547,8 +23547,8 @@
     },
     {
       "id": 3783601,
-      "url": "https://www.tvmaze.com/episodes/3783601/wwe-nxt-20x46-46",
-      "name": "46",
+      "url": "https://www.tvmaze.com/episodes/3783601/wwe-nxt-20x46-main-event-kendal-grey-vs-kelani-jordan-c-for-the-nxt-womens-championship",
+      "name": "Main Event: Kendal Grey vs. Kelani Jordan (c) for the NXT Women's Championship",
       "season": 20,
       "number": 46,
       "type": "regular",

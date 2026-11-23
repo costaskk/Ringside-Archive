@@ -1,7 +1,7 @@
 {
   "programId": "wwe-raw",
   "tvMazeId": 802,
-  "fetchedAt": "2026-11-16T12:55:33.972Z",
+  "fetchedAt": "2026-11-23T14:56:57.665Z",
   "show": {
     "id": 802,
     "url": "https://www.tvmaze.com/shows/802/wwe-monday-night-raw",
@@ -15,7 +15,7 @@
     ],
     "status": "Running",
     "runtime": null,
-    "averageRuntime": 179,
+    "averageRuntime": 178,
     "premiered": "1993-01-11",
     "ended": null,
     "officialSite": "http://www.wwe.com/",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568559.jpg"
     },
     "summary": "<p><b>WWE Monday Night RAW</b> is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere wrestling event and brand. Since its launch in 1993, WWE Monday Night RAW continues to air live on Monday nights. It is generally seen as the company's flagship program due to its prolific history, high ratings, weekly live format, and emphasis on pay-per-views. Monday Night RAW is high profile enough to attract frequent visits from celebrities who usually serve as guest hosts for a single live event. Since its first episode, the show has been broadcast live or recorded from more than 197 different arenas in 165 cities and towns in seven different nations: including the United States, Canada, the United Kingdom twice a year, Afghanistan for a special Tribute to the Troops, Germany, Japan, Italy and Mexico.</p>",
-    "updated": 1794769907,
+    "updated": 1795398409,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/802"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3717631",
-        "name": "#1746 - Lenovo Center in Raleigh, NC"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3717632",
         "name": "#1747 - Intrust Bank Arena in Wichita, KS"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3717633",
+        "name": "#1748 - Simmons Bank Arena in North Little Rock, AR"
       }
     }
   },
@@ -45634,7 +45634,7 @@
         "average": null
       },
       "image": null,
-      "summary": "<p>World Heavyweight Champion Roman Reigns will address Undisputed WWE Champion Sami Zayn and their upcoming Men's Crown Jewel Championship Match this Monday on Raw. </p><p>John Cena is returning to Monday Night Raw in Brooklyn, N.Y., for a special announcement. </p><p>Once a close friend of Solo Sikoa, Royce Keys broke away and formed The 946 with Bronco Nima, Lucien Price, Carmelo Hayes and Jaida Parker. With animosity at a fever pitch, Sikoa and Keys are ready for war on Raw.</p><p>Intercontinental Champion Chad Gable is set to put the gold on the line against the deceptive Ethan Page. Who will walk out of Brooklyn, N.Y., with the Intercontinental Championship? </p><p>Mr. Money in the Bank Penta, Je'Von Evans and Dragon Lee are out to check the powers of the The Vision in a Six-Man Tag Team Match on Raw. </p>",
+      "summary": "<p>World Heavyweight Champion Roman Reigns will address Undisputed WWE Champion Sami Zayn and their upcoming Men's Crown Jewel Championship Match this Monday on Raw. </p><p>John Cena is returning to Monday Night Raw in Brooklyn, N.Y., for a special announcement. </p><p>Once a close friend of Solo Sikoa, Royce Keys broke away and formed The 946 with Bronco Nima, Lucien Price, Carmelo Hayes and Jaida Parker. With animosity at a fever pitch, Sikoa and Keys are ready for war on Raw.</p><p>Intercontinental Champion Chad Gable is set to put the gold on the line against the deceptive Ethan Page. Who will walk out of Brooklyn, N.Y., with the Intercontinental Championship? </p><p>Mr. Money in the Bank Penta, Je'Von Evans and Dragon Lee are out to check the powers of the The Vision in a Six-Man Tag Team Match on Raw.</p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3680025"
@@ -45681,12 +45681,12 @@
       "airdate": "2026-11-16",
       "airtime": "",
       "airstamp": "2026-11-16T12:00:00+00:00",
-      "runtime": null,
+      "runtime": 150,
       "rating": {
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>Tonight John Cena returns to Raw en route to The John Cena Classic. Cena has already invited the likes of Cody Rhodes, Zilla Fatu, NXT Women's Champion Kelani Jordan, Fatal Influence and Charlotte Flair. Who will The Greatest of All Time select next? Find out tonight.</p><p>IYO SKY is set to challenge Women's Intercontinental Champion Raquel Rodriguez on Raw. What part will The Judgment Day play in the outcome? Will Rodriguez continue her dominant title reign? Or will The Genius of the Sky rise above? </p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3717631"
@@ -45802,9 +45802,9 @@
       }
     },
     {
-      "id": 3717636,
-      "url": "https://www.tvmaze.com/episodes/3717636/wwe-monday-night-raw-33x51-1751-espn-wide-world-of-sports-complex-in-orlando-fl",
-      "name": "#1751 - ESPN Wide World of Sports Complex in Orlando, FL",
+      "id": 3824934,
+      "url": "https://www.tvmaze.com/episodes/3824934/wwe-monday-night-raw-33x51-1751-adventhealth-arena-at-espn-wide-world-of-sports-in-kissimmee-fl",
+      "name": "#1751 - AdventHealth Arena at ESPN Wide World of Sports in Kissimmee, FL",
       "season": 33,
       "number": 51,
       "type": "regular",
@@ -45819,7 +45819,7 @@
       "summary": null,
       "_links": {
         "self": {
-          "href": "https://api.tvmaze.com/episodes/3717636"
+          "href": "https://api.tvmaze.com/episodes/3824934"
         },
         "show": {
           "href": "https://api.tvmaze.com/shows/802",
