@@ -1,7 +1,7 @@
 {
   "programId": "wwe-ppv",
   "tvMazeId": 2855,
-  "fetchedAt": "2026-11-23T14:56:56.849Z",
+  "fetchedAt": "2026-11-30T15:46:13.378Z",
   "show": {
     "id": 2855,
     "url": "https://www.tvmaze.com/shows/2855/wwe-premium-live-events",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 7
     },
-    "weight": 90,
+    "weight": 98,
     "network": null,
     "webChannel": {
       "id": 265,
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/645/1612505.jpg"
     },
     "summary": null,
-    "updated": 1795227759,
+    "updated": 1795922619,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/2855"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3722404",
-        "name": "Crown Jewel 2026 - ANB Arena in Riyadh, Saudi Arabia"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3671718",
         "name": "Survivor Series WarGames 2026 - Daikin Park in Houston, TX"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3717629",
+        "name": "Wrestlepalooza 2026 - RAC Arena in Perth, Australia"
       }
     }
   },
@@ -14046,12 +14046,12 @@
       "airdate": "2026-11-28",
       "airtime": "18:00",
       "airstamp": "2026-11-28T23:00:00+00:00",
-      "runtime": null,
+      "runtime": 263,
       "rating": {
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>One of WWE's most anticipated events of the year, <i>Survivor Series: WarGames</i> will bring together an all-star lineup headlined by a WarGames showdown between The Bloodline and The 946, a traditional <i>Survivor Series</i> elimination match featuring Team USA against Team Mexico and appearances by WWE icons The Rock and John Cena.</p><p>In the men's WarGames match, World Heavyweight Champion Roman Reigns leads The Bloodline, featuring Jey Uso, Jimmy Uso, Jacob Fatu and Solo Sikoa, into battle against The 946's Royce Keys, Carmelo Hayes, Bronco Nima, Lucien Price and Cruz Montana.</p><p>In the women's WarGames match, Charlotte Flair, Stephanie Vaquer, Alexa Bliss, Tatum Paxley and Bayley will join forces against Fatal Influence, Jade Cargill and Michin.</p><p>Team USA will face Team Mexico in a traditional <i>Survivor Series</i> elimination match, with Cody Rhodes, CM Punk, Je'Von Evans, LA Knight and Seth Rollins representing the United States against Rey Mysterio, Penta, Rey Fenix, Dragon Lee and El Grande Americano representing Mexico. </p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3671718"
@@ -14070,8 +14070,8 @@
       "number": 13,
       "type": "regular",
       "airdate": "2026-12-12",
-      "airtime": "",
-      "airstamp": "2026-12-12T17:00:00+00:00",
+      "airtime": "07:00",
+      "airstamp": "2026-12-12T12:00:00+00:00",
       "runtime": null,
       "rating": {
         "average": null
@@ -14107,6 +14107,32 @@
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3692740"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/2855",
+          "name": "WWE Premium Live Events"
+        }
+      }
+    },
+    {
+      "id": 3839143,
+      "url": "https://www.tvmaze.com/episodes/3839143/wwe-premium-live-events-2027-02-27-elimination-chamber-2027-prudential-center-in-newark-nj",
+      "name": "Elimination Chamber 2027 - Prudential Center in Newark, NJ",
+      "season": 2027,
+      "number": 2,
+      "type": "regular",
+      "airdate": "2027-02-27",
+      "airtime": "",
+      "airstamp": "2027-02-27T17:00:00+00:00",
+      "runtime": null,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3839143"
         },
         "show": {
           "href": "https://api.tvmaze.com/shows/2855",

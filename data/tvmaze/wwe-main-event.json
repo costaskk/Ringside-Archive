@@ -1,7 +1,7 @@
 {
   "programId": "wwe-main-event",
   "tvMazeId": 16753,
-  "fetchedAt": "2026-11-23T14:57:00.961Z",
+  "fetchedAt": "2026-11-30T15:46:17.484Z",
   "show": {
     "id": 16753,
     "url": "https://www.tvmaze.com/shows/16753/wwe-main-event",
@@ -26,7 +26,7 @@
     "rating": {
       "average": null
     },
-    "weight": 88,
+    "weight": 83,
     "network": null,
     "webChannel": {
       "id": 773,
@@ -55,12 +55,12 @@
         "href": "https://api.tvmaze.com/shows/16753"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3554352",
-        "name": "Main Event 738"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3554353",
         "name": "Main Event 739"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3554354",
+        "name": "Main Event 740"
       }
     }
   },

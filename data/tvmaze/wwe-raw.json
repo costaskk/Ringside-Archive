@@ -1,7 +1,7 @@
 {
   "programId": "wwe-raw",
   "tvMazeId": 802,
-  "fetchedAt": "2026-11-23T14:56:57.665Z",
+  "fetchedAt": "2026-11-30T15:46:14.176Z",
   "show": {
     "id": 802,
     "url": "https://www.tvmaze.com/shows/802/wwe-monday-night-raw",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568559.jpg"
     },
     "summary": "<p><b>WWE Monday Night RAW</b> is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere wrestling event and brand. Since its launch in 1993, WWE Monday Night RAW continues to air live on Monday nights. It is generally seen as the company's flagship program due to its prolific history, high ratings, weekly live format, and emphasis on pay-per-views. Monday Night RAW is high profile enough to attract frequent visits from celebrities who usually serve as guest hosts for a single live event. Since its first episode, the show has been broadcast live or recorded from more than 197 different arenas in 165 cities and towns in seven different nations: including the United States, Canada, the United Kingdom twice a year, Afghanistan for a special Tribute to the Troops, Germany, Japan, Italy and Mexico.</p>",
-    "updated": 1795398409,
+    "updated": 1796046569,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/802"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3717632",
-        "name": "#1747 - Intrust Bank Arena in Wichita, KS"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3717633",
         "name": "#1748 - Simmons Bank Arena in North Little Rock, AR"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3717634",
+        "name": "#1749 - Huntington Center in Toledo, OH"
       }
     }
   },
@@ -45707,12 +45707,12 @@
       "airdate": "2026-11-23",
       "airtime": "",
       "airstamp": "2026-11-23T12:00:00+00:00",
-      "runtime": null,
+      "runtime": 147,
       "rating": {
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>Find out how World Heavyweight Champion Roman Reigns and The Bloodline will respond days before their epic clash at Survivor Series, tonight.</p><p>Intercontinental Champion Ethan Page will put his title on the line against AAA World Cruiserweight Champion Rey Fenix. </p><p>Sol Ruca takes on Lyra Valkyria after a verbal altercation last week over who is more deserving of a title match against new Women's Intercontinental Champion IYO SKY.</p><p>Stephanie Vaquer is set to join forces with Bayley against Fallon Henley and Lainey Reid of Fatal Influence prior to Saturday's Women's WarGames Match at Survivor Series.  </p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3717632"

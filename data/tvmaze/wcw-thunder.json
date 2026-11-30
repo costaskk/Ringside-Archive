@@ -1,7 +1,7 @@
 {
   "programId": "wcw-thunder",
   "tvMazeId": 39473,
-  "fetchedAt": "2026-11-23T14:56:58.224Z",
+  "fetchedAt": "2026-11-30T15:46:14.694Z",
   "show": {
     "id": 39473,
     "url": "https://www.tvmaze.com/shows/39473/wcw-thunder",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 72,
+    "weight": 42,
     "network": {
       "id": 32,
       "name": "TBS",

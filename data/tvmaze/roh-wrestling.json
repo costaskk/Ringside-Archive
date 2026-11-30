@@ -1,7 +1,7 @@
 {
   "programId": "roh-wrestling",
   "tvMazeId": 25153,
-  "fetchedAt": "2026-11-23T14:57:00.750Z",
+  "fetchedAt": "2026-11-30T15:46:17.288Z",
   "show": {
     "id": 25153,
     "url": "https://www.tvmaze.com/shows/25153/ring-of-honor-wrestling",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 91,
+    "weight": 92,
     "network": {
       "id": 72,
       "name": "Syndication",
@@ -53,10 +53,6 @@
         "href": "https://api.tvmaze.com/shows/25153"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3796104",
-        "name": "Episode 47"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3796105",
         "name": "Episode 48"
       }

@@ -1,7 +1,7 @@
 {
   "programId": "aew-battle-belts",
   "tvMazeId": 59565,
-  "fetchedAt": "2026-11-16T12:55:40.798Z",
+  "fetchedAt": "2026-11-30T15:46:20.092Z",
   "show": {
     "id": 59565,
     "url": "https://www.tvmaze.com/shows/59565/aew-battle-of-the-belts",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 6
     },
-    "weight": 80,
+    "weight": 44,
     "network": {
       "id": 14,
       "name": "TNT",
