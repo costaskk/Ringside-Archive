@@ -1,7 +1,7 @@
 {
   "programId": "roh-wrestling",
   "tvMazeId": 25153,
-  "fetchedAt": "2026-11-30T15:46:17.288Z",
+  "fetchedAt": "2026-12-07T15:45:08.569Z",
   "show": {
     "id": 25153,
     "url": "https://www.tvmaze.com/shows/25153/ring-of-honor-wrestling",
@@ -11,7 +11,7 @@
     "genres": [],
     "status": "Running",
     "runtime": 120,
-    "averageRuntime": 78,
+    "averageRuntime": 79,
     "premiered": "2011-09-24",
     "ended": null,
     "officialSite": "http://www.rohwrestling.com",
@@ -47,14 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/498/1245484.jpg"
     },
     "summary": "<p>Hard-hitting pro-wrestling action from the stars of ROH.</p>",
-    "updated": 1792949371,
+    "updated": 1796325393,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/25153"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3796105",
-        "name": "Episode 48"
+        "href": "https://api.tvmaze.com/episodes/3844050",
+        "name": "Episode 49"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3844051",
+        "name": "Episode 50"
       }
     }
   },
@@ -17966,6 +17970,136 @@
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3796105"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/25153",
+          "name": "Ring of Honor Wrestling"
+        }
+      }
+    },
+    {
+      "id": 3844050,
+      "url": "https://www.tvmaze.com/episodes/3844050/ring-of-honor-wrestling-2026-12-03-episode-49",
+      "name": "Episode 49",
+      "season": 2026,
+      "number": 49,
+      "type": "regular",
+      "airdate": "2026-12-03",
+      "airtime": "20:00",
+      "airstamp": "2026-12-04T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3844050"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/25153",
+          "name": "Ring of Honor Wrestling"
+        }
+      }
+    },
+    {
+      "id": 3844051,
+      "url": "https://www.tvmaze.com/episodes/3844051/ring-of-honor-wrestling-2026-12-10-episode-50",
+      "name": "Episode 50",
+      "season": 2026,
+      "number": 50,
+      "type": "regular",
+      "airdate": "2026-12-10",
+      "airtime": "20:00",
+      "airstamp": "2026-12-11T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3844051"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/25153",
+          "name": "Ring of Honor Wrestling"
+        }
+      }
+    },
+    {
+      "id": 3844052,
+      "url": "https://www.tvmaze.com/episodes/3844052/ring-of-honor-wrestling-2026-12-17-episode-51",
+      "name": "Episode 51",
+      "season": 2026,
+      "number": 51,
+      "type": "regular",
+      "airdate": "2026-12-17",
+      "airtime": "20:00",
+      "airstamp": "2026-12-18T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3844052"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/25153",
+          "name": "Ring of Honor Wrestling"
+        }
+      }
+    },
+    {
+      "id": 3844053,
+      "url": "https://www.tvmaze.com/episodes/3844053/ring-of-honor-wrestling-2026-12-24-episode-52",
+      "name": "Episode 52",
+      "season": 2026,
+      "number": 52,
+      "type": "regular",
+      "airdate": "2026-12-24",
+      "airtime": "20:00",
+      "airstamp": "2026-12-25T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3844053"
+        },
+        "show": {
+          "href": "https://api.tvmaze.com/shows/25153",
+          "name": "Ring of Honor Wrestling"
+        }
+      }
+    },
+    {
+      "id": 3844054,
+      "url": "https://www.tvmaze.com/episodes/3844054/ring-of-honor-wrestling-2026-12-31-episode-53",
+      "name": "Episode 53",
+      "season": 2026,
+      "number": 53,
+      "type": "regular",
+      "airdate": "2026-12-31",
+      "airtime": "20:00",
+      "airstamp": "2027-01-01T01:00:00+00:00",
+      "runtime": 120,
+      "rating": {
+        "average": null
+      },
+      "image": null,
+      "summary": null,
+      "_links": {
+        "self": {
+          "href": "https://api.tvmaze.com/episodes/3844054"
         },
         "show": {
           "href": "https://api.tvmaze.com/shows/25153",

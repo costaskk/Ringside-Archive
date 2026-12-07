@@ -1,7 +1,7 @@
 {
   "programId": "wwe-nxt",
   "tvMazeId": 2266,
-  "fetchedAt": "2026-11-30T15:46:17.129Z",
+  "fetchedAt": "2026-12-07T15:45:08.349Z",
   "show": {
     "id": 2266,
     "url": "https://www.tvmaze.com/shows/2266/wwe-nxt",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/624/1560269.jpg"
     },
     "summary": "<p>Each Wednesday at 8:00 p.m. ET, WWE Superstars and Divas of tomorrow face off on <b>WWE NXT</b><i>,</i> a one-hour weekly show that features the brightest and best of WWE's rising stars. WWE NXT showcases the Superstars and Divas from WWE's Performance Center as well as appearances from WWE Superstars and Legends in an intimate setting. WWE NXT broadcasts from the state-of-the-art Full Sail LIVE venue on the Full Sail University in campus in Orlando, Florida.</p>",
-    "updated": 1795574913,
+    "updated": 1796433691,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/2266"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3783602",
-        "name": "Main Event: Izzi Dame vs. Zaria (c) for the Women's North American Championship"
+        "href": "https://api.tvmaze.com/episodes/3783604",
+        "name": "Main Event: EK Prosper vs. Zilla Fatu vs. Kam Hendrix vs. Tristan Angels in a North American Championship #1 contender's fatal 4-way match"
       },
       "nextepisode": {
-        "href": "https://api.tvmaze.com/episodes/3783604",
-        "name": "48"
+        "href": "https://api.tvmaze.com/episodes/3783605",
+        "name": "49"
       }
     }
   },
@@ -23599,8 +23599,8 @@
     },
     {
       "id": 3783604,
-      "url": "https://www.tvmaze.com/episodes/3783604/wwe-nxt-20x48-48",
-      "name": "48",
+      "url": "https://www.tvmaze.com/episodes/3783604/wwe-nxt-20x48-main-event-ek-prosper-vs-zilla-fatu-vs-kam-hendrix-vs-tristan-angels-in-a-north-american-championship-1-contenders-fatal-4-way-match",
+      "name": "Main Event: EK Prosper vs. Zilla Fatu vs. Kam Hendrix vs. Tristan Angels in a North American Championship #1 contender's fatal 4-way match",
       "season": 20,
       "number": 48,
       "type": "regular",
@@ -23651,8 +23651,8 @@
     },
     {
       "id": 3783606,
-      "url": "https://www.tvmaze.com/episodes/3783606/wwe-nxt-20x50-50",
-      "name": "50",
+      "url": "https://www.tvmaze.com/episodes/3783606/wwe-nxt-20x50-worlds-collide-doomsday",
+      "name": "Worlds Collide Doomsday",
       "season": 20,
       "number": 50,
       "type": "regular",

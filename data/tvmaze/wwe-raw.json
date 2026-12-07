@@ -1,7 +1,7 @@
 {
   "programId": "wwe-raw",
   "tvMazeId": 802,
-  "fetchedAt": "2026-11-30T15:46:14.176Z",
+  "fetchedAt": "2026-12-07T15:45:05.349Z",
   "show": {
     "id": 802,
     "url": "https://www.tvmaze.com/shows/802/wwe-monday-night-raw",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568559.jpg"
     },
     "summary": "<p><b>WWE Monday Night RAW</b> is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere wrestling event and brand. Since its launch in 1993, WWE Monday Night RAW continues to air live on Monday nights. It is generally seen as the company's flagship program due to its prolific history, high ratings, weekly live format, and emphasis on pay-per-views. Monday Night RAW is high profile enough to attract frequent visits from celebrities who usually serve as guest hosts for a single live event. Since its first episode, the show has been broadcast live or recorded from more than 197 different arenas in 165 cities and towns in seven different nations: including the United States, Canada, the United Kingdom twice a year, Afghanistan for a special Tribute to the Troops, Germany, Japan, Italy and Mexico.</p>",
-    "updated": 1796046569,
+    "updated": 1796585431,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/802"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3717633",
-        "name": "#1748 - Simmons Bank Arena in North Little Rock, AR"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3717634",
         "name": "#1749 - Huntington Center in Toledo, OH"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3717635",
+        "name": "#1750 - RAC Arena in Perth, Australia"
       }
     }
   },
@@ -45733,12 +45733,12 @@
       "airdate": "2026-11-30",
       "airtime": "",
       "airstamp": "2026-11-30T12:00:00+00:00",
-      "runtime": null,
+      "runtime": 157,
       "rating": {
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>The Bloodline won WarGames at Survivor Series, but The 946 obliterated them with a brutal post-match attack. Will World Heavyweight Champion Roman Reigns continue the war alone?</p><p>One week after defeating Lyra Valkyria, Sol Ruca will challenge IYO SKY for the Women's Intercontinental Title, giving her the possibility of becoming a two-time champion. Can Ruca rise above The Genius of the Sky to Sol Snatch the gold?</p><p>Penta and Evans competed against each other in the Traditional 5-on-5 Survivor Series Elimination Match at Survivor Series, with Penta emerging as the sole survivor. Now, they will reunite to face Los Americanos.</p><p>Liv Morgan successfully defended the Women's World Title against Becky Lynch. Still riding the high of her triumph, the self-proclaimed \"Greatest Women's World Champion of All Time\" is ready to celebrate her Survivor Series win.</p><p>After the turbulent Traditional Survivor Series Elimination Match, Seth Rollins will return to Raw tonight.</p><p>Following a heated backstage altercation and escalating tensions in recent weeks, Chad Gable asked General Manager Adam Pearce for a match against Big Cass.</p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3717633"

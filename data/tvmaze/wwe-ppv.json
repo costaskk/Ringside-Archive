@@ -1,7 +1,7 @@
 {
   "programId": "wwe-ppv",
   "tvMazeId": 2855,
-  "fetchedAt": "2026-11-30T15:46:13.378Z",
+  "fetchedAt": "2026-12-07T15:45:04.552Z",
   "show": {
     "id": 2855,
     "url": "https://www.tvmaze.com/shows/2855/wwe-premium-live-events",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 7
     },
-    "weight": 98,
+    "weight": 97,
     "network": null,
     "webChannel": {
       "id": 265,
@@ -47,7 +47,7 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/645/1612505.jpg"
     },
     "summary": null,
-    "updated": 1795922619,
+    "updated": 1796562868,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/2855"
@@ -14077,7 +14077,7 @@
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>There's no shortage of history in the rivalry between Sami Zayn and Kevin Owens, and the two are set to author another chapter at Wrestlepalooza.</p><p>Chelsea Green has her mind set on reclaiming the WWE Women's Title and ending Tiffy Time. Will Green ride the wave of momentum to reclaim the title?</p><p>At Wrestlepalooza, Intercontinental Champion Ethan Page will defend the title in a rematch against Chad Gable. </p><p>Gunther has built his career off vanquishing the most accomplished and legendary Superstars that have crossed his path, but he's yet to face a challenge quite like \"The Demon\" Finn Bálor.</p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3717629"

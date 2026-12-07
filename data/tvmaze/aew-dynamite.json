@@ -1,7 +1,7 @@
 {
   "programId": "aew-dynamite",
   "tvMazeId": 42189,
-  "fetchedAt": "2026-11-30T15:46:19.391Z",
+  "fetchedAt": "2026-12-07T15:45:10.547Z",
   "show": {
     "id": 42189,
     "url": "https://www.tvmaze.com/shows/42189/all-elite-wrestling-dynamite",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 6.7
     },
-    "weight": 97,
+    "weight": 96,
     "network": {
       "id": 32,
       "name": "TBS",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624689.jpg"
     },
     "summary": "<p>WarnerMedia announced today that it is partnering with All Elite Wrestling (AEW), the new professional wrestling promotion featuring a world-class roster of diverse male and female wrestlers, giving fans a new wrestling experience for the first time in 20 years. WarnerMedia and AEW together will build this powerhouse sporting league from the ground up and will begin airing weekly matches later this year. With this league, AEW is introducing a new generation of wrestlers to fans, offering fun, gripping and authentic athletic matches that will make wrestling more accessible to a broad audience.</p>",
-    "updated": 1795665187,
+    "updated": 1796270998,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/42189"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3774983",
-        "name": "#372 - Thanksgiving Eve: LFCU Arena in Omaha, NE"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3784671",
         "name": "#373 - Sames Auto Arena in Laredo, TX"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3784672",
+        "name": "#373 - Winter is Coming: Arena Monterrey in Monterrey, Mexico"
       }
     }
   },
@@ -9968,7 +9968,7 @@
       "airdate": "2026-12-02",
       "airtime": "20:00",
       "airstamp": "2026-12-03T01:00:00+00:00",
-      "runtime": 180,
+      "runtime": 160,
       "rating": {
         "average": null
       },

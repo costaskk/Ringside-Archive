@@ -1,7 +1,7 @@
 {
   "programId": "wos-revival",
   "tvMazeId": 36637,
-  "fetchedAt": "2026-11-30T15:46:18.799Z",
+  "fetchedAt": "2026-12-07T15:45:10.042Z",
   "show": {
     "id": 36637,
     "url": "https://www.tvmaze.com/shows/36637/wos-wrestling",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 45,
+    "weight": 77,
     "network": {
       "id": 35,
       "name": "ITV1",

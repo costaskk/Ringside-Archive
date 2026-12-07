@@ -1,7 +1,7 @@
 {
   "programId": "wwe-superstars-revival",
   "tvMazeId": 16770,
-  "fetchedAt": "2026-11-30T15:46:16.879Z",
+  "fetchedAt": "2026-12-07T15:45:08.154Z",
   "show": {
     "id": 16770,
     "url": "https://www.tvmaze.com/shows/16770/wwe-superstars",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 53,
+    "weight": 81,
     "network": null,
     "webChannel": {
       "id": 15,

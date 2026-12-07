@@ -1,7 +1,7 @@
 {
   "programId": "aew-collision",
   "tvMazeId": 68778,
-  "fetchedAt": "2026-11-30T15:46:20.589Z",
+  "fetchedAt": "2026-12-07T15:45:11.736Z",
   "show": {
     "id": 68778,
     "url": "https://www.tvmaze.com/shows/68778/aew-collision",
@@ -24,7 +24,7 @@
     "rating": {
       "average": 3.3
     },
-    "weight": 94,
+    "weight": 95,
     "network": {
       "id": 14,
       "name": "TNT",
@@ -47,18 +47,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624690.jpg"
     },
     "summary": "<p>This live, two-hour, in-ring show will air every Saturday night from 8-10 p.m. ET and feature more wrestlers, more stories and more action to super-serve fans. <b>AEW: Collision </b>will feature headliners including Miro, Samoa Joe, Thunder Rosa, Powerhouse Hobbs, and Andrade El Idolo. </p>",
-    "updated": 1795762296,
+    "updated": 1796274432,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/68778"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3784679",
-        "name": "#183 - Thanksgiving: LFCU Arena in Omaha, NE"
+        "href": "https://api.tvmaze.com/episodes/3784680",
+        "name": "#185 - Boeing Center at Tech Port in San Antonio, TX"
       },
       "nextepisode": {
-        "href": "https://api.tvmaze.com/episodes/3838329",
-        "name": "#184 - Sames Auto Arena in Laredo, TX"
+        "href": "https://api.tvmaze.com/episodes/3784681",
+        "name": "#186 - Winter is Coming: Arena Monterrey in Monterrey, Mexico"
       }
     }
   },
@@ -4881,9 +4881,9 @@
       "number": 55,
       "type": "regular",
       "airdate": "2026-12-02",
-      "airtime": "22:00",
-      "airstamp": "2026-12-03T03:00:00+00:00",
-      "runtime": 60,
+      "airtime": "22:40",
+      "airstamp": "2026-12-03T03:40:00+00:00",
+      "runtime": 74,
       "rating": {
         "average": null
       },

@@ -1,7 +1,7 @@
 {
   "programId": "ecw-tnt",
   "tvMazeId": 25029,
-  "fetchedAt": "2026-11-30T15:46:15.196Z",
+  "fetchedAt": "2026-12-07T15:45:06.407Z",
   "show": {
     "id": 25029,
     "url": "https://www.tvmaze.com/shows/25029/ecw-on-tnn",
@@ -24,7 +24,7 @@
     "rating": {
       "average": null
     },
-    "weight": 52,
+    "weight": 28,
     "network": {
       "id": 34,
       "name": "Paramount Network",

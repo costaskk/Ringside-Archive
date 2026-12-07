@@ -1,7 +1,7 @@
 {
   "programId": "wwe-smackdown",
   "tvMazeId": 803,
-  "fetchedAt": "2026-11-30T15:46:15.177Z",
+  "fetchedAt": "2026-12-07T15:45:06.450Z",
   "show": {
     "id": 803,
     "url": "https://www.tvmaze.com/shows/803/wwe-friday-night-smackdown",
@@ -51,18 +51,18 @@
       "original": "https://static.tvmaze.com/uploads/images/original_untouched/568/1420164.jpg"
     },
     "summary": "<p>Featuring a star-studded cast of WWE Superstars, <b>SmackDown Live</b> delivers a shot of adrenaline to viewers and bring fans over-the-top action, feats of athleticism beyond the reach of mortal men, and WWE's special brand of drama.</p>",
-    "updated": 1795833325,
+    "updated": 1796483779,
     "_links": {
       "self": {
         "href": "https://api.tvmaze.com/shows/803"
       },
       "previousepisode": {
-        "href": "https://api.tvmaze.com/episodes/3717641",
-        "name": "#1421 - Intrust Bank Arena in Wichita, KS"
-      },
-      "nextepisode": {
         "href": "https://api.tvmaze.com/episodes/3717642",
         "name": "#1422 - Van Andel Arena in Grand Rapids, MI"
+      },
+      "nextepisode": {
+        "href": "https://api.tvmaze.com/episodes/3717643",
+        "name": "#1423 - RAC Arena in Perth, Australia"
       }
     }
   },
@@ -37389,7 +37389,7 @@
         "average": null
       },
       "image": null,
-      "summary": null,
+      "summary": "<p>At Survivor Series: WarGames, Cody Rhodes and Team USA were defeated by Team Mexico in the Traditional Survivor Series Elimination Match, which saw Penta emerge as the sole survivor. A key moment occurred when Baron Corbin unleashed a surprise attack on The American Nightmare to cause Rhodes to be eliminated. What will Rhodes say about Corbin's attack?</p><p>Women's United States Champion Jacy Jayne of Fatal Influence will defend her title against WWE Women's Tag Team Champion Tatum Paxley.</p><p>One week after Paige helped Chelsea Green when she was being assaulted by Blake Monroe and Tiffany Stratton, Green and Paige will join forces against the dangerous combination of the WWE Women's Champion and The Glamour. </p>",
       "_links": {
         "self": {
           "href": "https://api.tvmaze.com/episodes/3717642"

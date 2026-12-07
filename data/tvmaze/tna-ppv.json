@@ -1,7 +1,7 @@
 {
   "programId": "tna-ppv",
   "tvMazeId": 80684,
-  "fetchedAt": "2026-11-30T15:46:16.365Z",
+  "fetchedAt": "2026-12-07T15:45:07.556Z",
   "show": {
     "id": 80684,
     "url": "https://www.tvmaze.com/shows/80684/tna-ppv",
@@ -22,7 +22,7 @@
     "rating": {
       "average": null
     },
-    "weight": 34,
+    "weight": 62,
     "network": {
       "id": 138,
       "name": "Pay-Per-View",
